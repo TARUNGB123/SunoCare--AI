@@ -1,0 +1,6 @@
+{
+  "name": "SunoCare",
+  "description": "SunoCare – Your Voice. Your Health. Better Conversations. Multilingual voice-first patient intake assistant for Indian healthcare.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
